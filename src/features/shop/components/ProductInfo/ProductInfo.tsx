@@ -70,23 +70,6 @@ export function ProductInfo({ product }: ProductInfoProps) {
             <span>{product.sku || "-"}</span>
           </div>
 
-          <div className="flex items-center justify-between text-sm">
-            <span className="text-muted-foreground">
-              Availability
-            </span>
-
-            <span
-              className={
-                isInStock
-                  ? "rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700"
-                  : "rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-700"
-              }
-            >
-              {isInStock
-                ? "Available"
-                : "Not Available"}
-            </span>
-          </div>
         </div>
       </div>
 

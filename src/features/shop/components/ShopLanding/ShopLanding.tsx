@@ -32,8 +32,8 @@ export function ShopLanding() {
       <section className="mx-auto max-w-3xl">
         <ShopHeader
           eyebrow="BD Collection"
-          title="Discover Every Collection"
-          description="Browse premium fashion collections curated for every occasion. Explore categories or view our complete catalogue."
+          title="Explore Our Garment Sourcing Capabilities"
+          description="Discover a wide range of garment categories sourced through our trusted manufacturing partners in Bangladesh. We connect international buyers with reliable factories to meet their product requirements and sourcing needs."
           align="center"
           size="hero"
           showBreadcrumbs={false}

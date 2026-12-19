@@ -63,11 +63,6 @@ export function ShopByCategory() {
           <h2 className="mt-4 text-4xl font-bold tracking-tight">
             Product by Category
           </h2>
-
-          <p className="mt-4 text-muted-foreground">
-            Explore our carefully curated collections designed for every style
-            and occasion.
-          </p>
         </motion.div>
 
         <CategoryGrid categories={categoryCards} />

@@ -33,25 +33,6 @@ export function HeroContent({
       }}
       className="max-w-4xl"
     >
-      <motion.p
-        initial={{
-          opacity: 0,
-          y: 12,
-        }}
-        animate={{
-          opacity: 1,
-          y: 0,
-        }}
-        transition={{
-          delay: HERO_ANIMATION.CONTENT.START_DELAY,
-          duration: HERO_ANIMATION.CONTENT.FADE_DURATION,
-          ease: "easeOut",
-        }}
-        className="text-sm uppercase tracking-[0.3em] text-white/70"
-      >
-        {slide.eyebrow}
-      </motion.p>
-
       <motion.h1
         initial={{
           opacity: 0,

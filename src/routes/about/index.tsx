@@ -181,15 +181,13 @@ function AboutPage() {
                 </p>
 
                 <h2 className="text-4xl font-bold leading-tight md:text-5xl">
-                  Fashion isn't just what you wear.
-                  <br />
-                  It's how you express yourself.
+                  Your Trusted Garment Sourcing Partner in Bangladesh.
                 </h2>
 
                 <p className="mt-6 max-w-xl text-lg leading-8 text-white/90">
-                  Every piece is thoughtfully crafted with premium fabrics,
-                  modern silhouettes, and timeless elegance to help you look
-                  confident every single day.
+                  We help international buyers source quality garments directly from
+                  trusted factories in Bangladesh, making the manufacturing and
+                  sourcing process easier, more efficient, and dependable.
                 </p>
 
                 <div className="mt-10 flex flex-wrap gap-4">

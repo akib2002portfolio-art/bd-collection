@@ -40,12 +40,13 @@ export function MegaMenu({
             </p>
 
             <h3 className="mt-3 text-2xl font-bold">
-              Product Collection
+              Garment Sourcing
             </h3>
 
             <p className="mt-3 text-sm leading-7 text-muted-foreground">
-              Discover premium fashion designed with comfort, elegance and
-              timeless style.
+              We connect global buyers with trusted garment manufacturers in
+              Bangladesh, offering reliable sourcing solutions across a wide
+              range of apparel categories.
             </p>
           </div>
 
@@ -70,10 +71,6 @@ export function MegaMenu({
                 >
                   <div>
                     <h4 className="font-semibold">{item.label}</h4>
-
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      Browse our latest collection
-                    </p>
                   </div>
 
                   <ArrowUpRight

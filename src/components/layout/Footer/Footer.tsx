@@ -215,40 +215,6 @@ export function Footer() {
 
         </div>
 
-        <div className="mt-16 border-t border-white/10 pt-8">
-
-          <div className="flex flex-col items-center justify-between gap-4 text-sm text-white/50 md:flex-row">
-
-            <p>
-              {settings?.copyrightText ??
-                `© ${new Date().getFullYear()} ${settings?.storeName}. All rights reserved.`}
-            </p>
-
-            <div className="text-right">
-              <p className="text-sm text-white/50">
-                Website Designed & Developed by
-              </p>
-
-              <a
-                href="https://akibalimran.vercel.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-1 inline-block text-lg font-semibold text-white transition hover:text-primary"
-              >
-                Akib Al Imran
-              </a>
-
-              <p className="mt-1 text-xs text-white/45">
-                Full-Stack Software Engineer
-                <br />
-                React • TypeScript • AI • UI/UX
-              </p>
-            </div>
-
-          </div>
-
-        </div>
-
       </div>
     </footer>
   );
